@@ -1,0 +1,21 @@
+[package]
+name = "openapi-rust-models"
+version = "0.1.0"
+edition = "2021"
+description = "Generate idiomatic Rust structs from OpenAPI 3.x schemas"
+license = "MIT"
+repository = "https://github.com/Onyx2406/openapi-rust-models"
+keywords = ["openapi", "codegen", "rust", "serde"]
+categories = ["development-tools", "web-programming"]
+
+[dependencies]
+openapiv3 = "2"
+serde = { version = "1", features = ["derive"] }
+serde_yaml = "0.9"
+quote = "1"
+proc-macro2 = "1"
+syn = { version = "2", features = ["full"] }
+prettyplease = "0.2"
+clap = { version = "4", features = ["derive"] }
+heck = "0.5"
+indexmap = { version = "2", features = ["serde"] }
